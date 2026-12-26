@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Explainer | CodeBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeBuddy<span>.</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="code-explainer.html">Code Explainer</a>
+        </div>
+        <a href="index.html" class="back-link">Back to Home</a>
+    </nav>
+
+    <section class="explainer-section">
+
+        <div class="explainer-heading">
+            <p class="tagline">LEARN PROGRAMMING THE SMART WAY</p>
+            <h1>AI Code Explainer</h1>
+            <p>Paste your code and understand how it works, line by line.</p>
+        </div>
+
+        <div class="code-workspace">
+
+            <div class="editor-panel">
+
+                <div class="editor-header">
+                    <h3>Your Code</h3>
+
+                    <select id="language">
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="c">C</option>
+                    </select>
+                </div>
+
+                <textarea id="codeInput"
+                    placeholder="Paste your code here..."></textarea>
+                <div class="logic-mode">
+                <label>
+                <input type="checkbox" id="logicMode">
+                <span>Logic First Mode</span>
+                </label>
+                <p>Learn the logic through hints and guiding questions.</p>
+                </div>
+
+                <button class="primary-btn" id="explainBtn">
+                    Explain My Code →
+                </button>
+
+            </div>
+
+            <div class="output-panel">
+
+                <h3>Code Explanation</h3>
+
+                <div id="explanation">
+                    <div class="empty-state">
+                        <div class="feature-icon">💡</div>
+                        <h3>Your explanation will appear here</h3>
+                        <p>
+                            Select a language, paste your code
+                            and click Explain My Code.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+<script src="explainer.js"></script>
+
+</body>
+</html>

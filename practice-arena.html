@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Arena | CodeBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeBuddy<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="code-explainer.html">Code Explainer</a>
+            <a href="smart-debugger.html">Smart Debugger</a>
+            <a href="coding-tutor.html">Coding Tutor</a>
+            <a href="practice-arena.html">Practice Arena</a>
+        </div>
+
+        <a href="index.html" class="back-link">Back to Home</a>
+    </nav>
+
+    <section class="explainer-section">
+
+        <div class="explainer-heading">
+            <p class="tagline">PRACTICE. IMPROVE. MASTER.</p>
+            <h1>AI Practice Arena</h1>
+            <p>Challenge yourself with programming problems and improve your coding skills.</p>
+        </div>
+
+        <!-- PROGRESS TRACKER LINK -->
+
+        <div style="text-align: right; margin-bottom: 25px;">
+            <a href="progress-tracker.html" class="primary-btn">
+                📊 My Progress →
+            </a>
+        </div>
+
+        <div class="code-workspace">
+
+            <!-- LEFT PANEL -->
+
+            <div class="editor-panel">
+
+                <div class="editor-header">
+                    <h3>Your Challenge</h3>
+
+                    <select id="practiceLanguage">
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="C">C</option>
+                    </select>
+                </div>
+
+                <!-- DIFFICULTY -->
+
+                <div class="challenge-details">
+
+                    <label for="difficulty">Choose Difficulty</label>
+
+                    <select id="difficulty">
+                        <option value="Easy">Easy</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Hard">Hard</option>
+                    </select>
+
+                    <!-- DYNAMIC QUESTION -->
+
+                    <div id="challenge">
+
+                        <h3 id="challengeTitle">
+                            Find the Largest Number
+                        </h3>
+
+                        <p id="challengeDescription">
+                            Write a program to find the largest among three given numbers.
+                        </p>
+
+                        <p>
+                            <strong>Example Input:</strong>
+                            <span id="exampleInput">10, 25, 15</span>
+                        </p>
+
+                        <p>
+                            <strong>Expected Output:</strong>
+                            <span id="exampleOutput">25</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- CODE EDITOR -->
+
+                <h3 class="practice-editor-title">
+                    Write Your Solution
+                </h3>
+
+                <textarea
+                    id="practiceCode"
+                    placeholder="Write your code here..."
+                ></textarea>
+
+                <button class="primary-btn" id="submitBtn">
+                    Submit Solution →
+                </button>
+
+                <!-- QUESTION NAVIGATION -->
+
+                <div id="questionNavigation" style="display: none;">
+
+                    <button class="primary-btn" id="previousBtn">
+                        ← Previous
+                    </button>
+
+                    <button class="primary-btn" id="nextBtn">
+                        Next Question →
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT PANEL -->
+
+            <div class="output-panel">
+
+                <h3>AI Evaluation</h3>
+
+                <div id="feedbackResult">
+
+                    <div class="empty-state">
+
+                        <div class="feature-icon">🏆</div>
+
+                        <h3>Your feedback will appear here</h3>
+
+                        <p>
+                            Solve the challenge and submit your code
+                            to receive AI-powered feedback.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+<script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    <script src="practice.js"></script>
+
+
+</body>
+</html>

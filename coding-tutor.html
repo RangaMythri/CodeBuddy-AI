@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Coding Tutor | CodeBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeBuddy<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="code-explainer.html">Code Explainer</a>
+            <a href="smart-debugger.html">Smart Debugger</a>
+            <a href="coding-tutor.html">Coding Tutor</a>
+        </div>
+
+        <a href="index.html" class="back-link">Back to Home</a>
+    </nav>
+
+    <section class="explainer-section">
+
+        <div class="explainer-heading">
+            <p class="tagline">LEARN BY THINKING, NOT JUST COPYING</p>
+            <h1>AI Coding Tutor</h1>
+            <p>Practice programming with hints, guidance and step-by-step learning.</p>
+        </div>
+
+        <div class="code-workspace">
+
+            <div class="editor-panel">
+
+                <div class="editor-header">
+                    <h3>Your Question</h3>
+
+                    <select id="language">
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="C">C</option>
+                    </select>
+                </div>
+
+                <textarea id="questionInput"
+                    placeholder="Enter a programming question or problem you want help with..."></textarea>
+
+                <div class="logic-mode">
+                    <label>
+                        <input type="checkbox" id="logicMode" checked>
+                        <span>Logic First Mode</span>
+                    </label>
+                    <p>Get hints and guiding questions before seeing the complete solution.</p>
+                </div>
+
+                <button class="primary-btn" id="tutorBtn">
+                    Ask AI Tutor →
+                </button>
+
+            </div>
+
+            <div class="output-panel">
+
+                <h3>AI Tutor Guidance</h3>
+
+                <div id="tutorResult">
+                    <div class="empty-state">
+                        <div class="feature-icon">🎓</div>
+                        <h3>Your learning guidance will appear here</h3>
+                        <p>Enter a programming question and click Ask AI Tutor.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+
+    <script>
+       window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+       };
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script src="tutor.js"></script>
+
+</body>
+</html>

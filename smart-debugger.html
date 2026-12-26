@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Debugger | CodeBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeBuddy<span>.</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="code-explainer.html">Code Explainer</a>
+            <a href="smart-debugger.html">Smart Debugger</a>
+        </div>
+        <a href="index.html" class="back-link">Back to Home</a>
+    </nav>
+
+    <section class="explainer-section">
+
+        <div class="explainer-heading">
+            <p class="tagline">DEBUG SMARTER, LEARN FASTER</p>
+            <h1>AI Smart Debugger</h1>
+            <p>Find errors, understand why they occur, and learn how to fix them.</p>
+        </div>
+
+        <div class="code-workspace">
+
+            <div class="editor-panel">
+
+                <div class="editor-header">
+                    <h3>Your Code</h3>
+
+                    <select id="language">
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="C">C</option>
+                    </select>
+                </div>
+
+                <textarea id="codeInput"
+                    placeholder="Paste your code here..."></textarea>
+
+                <h3 class="error-label">Error Message (Optional)</h3>
+
+                <textarea id="errorInput"
+                    class="error-input"
+                    placeholder="Paste the error message from your terminal here..."></textarea>
+
+                <button class="primary-btn" id="debugBtn">
+                    Find the Bug →
+                </button>
+
+            </div>
+
+            <div class="output-panel">
+
+                <h3>Debugging Results</h3>
+
+                <div id="debugResult">
+                    <div class="empty-state">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Your debugging results will appear here</h3>
+                        <p>
+                            Select a language, paste your code
+                            and click Find the Bug.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+        },
+        svg: {
+            fontCache: 'global'
+        }
+    };
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+<script src="debugger.js"></script>
+
+</body>
+</html>

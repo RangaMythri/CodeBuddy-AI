@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracker | CodeBuddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">CodeBuddy<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="code-explainer.html">Code Explainer</a>
+            <a href="smart-debugger.html">Smart Debugger</a>
+            <a href="coding-tutor.html">Coding Tutor</a>
+            <a href="practice-arena.html">Practice Arena</a>
+        </div>
+
+        <a href="index.html" class="back-link">Back to Home</a>
+    </nav>
+
+    <section class="explainer-section">
+
+        <div class="explainer-heading">
+            <p class="tagline">TRACK. IMPROVE. ACHIEVE.</p>
+            <h1>My Learning Progress</h1>
+            <p>Track your coding practice and see how far you have improved.</p>
+        </div>
+
+        <div class="progress-dashboard">
+
+            <div class="progress-card">
+                <h3>Total Questions</h3>
+                <p id="totalQuestions">0</p>
+            </div>
+
+            <div class="progress-card">
+                <h3>Average Score</h3>
+                <p id="averageScore">0/10</p>
+            </div>
+
+            <div class="progress-card">
+                <h3>Best Score</h3>
+                <p id="bestScore">0/10</p>
+            </div>
+
+            <div class="progress-card">
+                <h3>Completed Today</h3>
+                <p id="todayQuestions">0</p>
+            </div>
+
+        </div>
+
+        <div class="progress-details">
+
+            <h2>Performance by Difficulty</h2>
+
+            <div class="difficulty-progress">
+                <h3>Easy</h3>
+                <div class="progress-bar">
+                    <div id="easyProgress" class="progress-fill"></div>
+                </div>
+                <p id="easyStats">0 questions attempted</p>
+            </div>
+
+            <div class="difficulty-progress">
+                <h3>Medium</h3>
+                <div class="progress-bar">
+                    <div id="mediumProgress" class="progress-fill"></div>
+                </div>
+                <p id="mediumStats">0 questions attempted</p>
+            </div>
+
+            <div class="difficulty-progress">
+                <h3>Hard</h3>
+                <div class="progress-bar">
+                    <div id="hardProgress" class="progress-fill"></div>
+                </div>
+                <p id="hardStats">0 questions attempted</p>
+            </div>
+
+        </div>
+
+        <div class="progress-details">
+            <h2>Learning Activity</h2>
+            <div id="activityHistory">
+                <p>No practice activity recorded yet.</p>
+                <p>Start solving questions in Practice Arena to build your progress.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="progress.js"></script>
+
+</body>
+</html>
