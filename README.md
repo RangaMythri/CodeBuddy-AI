@@ -97,4 +97,4 @@ All five core features have been developed and tested locally. Online deployment
 
 ### CodeBuddy Homepage
 
-![CodeBuddy Homepage](screenshots/codebuddy-homepage.png)
+![CodeBuddy Homepage](screenshots/CodeBuddy_homepage.png)
