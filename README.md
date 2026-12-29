@@ -98,3 +98,15 @@ All five core features have been developed and tested locally. Online deployment
 ### CodeBuddy Homepage
 
 ![CodeBuddy Homepage](screenshots/CodeBuddy_homepage.png)
+
+### AI Code Explainer
+![Code Explainer](screenshots/code-explainer.png)
+
+### Smart Debugger
+![Smart Debugger](screenshots/smart-debugger.png)
+
+### AI Coding Tutor
+![AI Coding Tutor](screenshots/coding-tutor.png)
+
+### AI Practice Arena
+![Practice Arena](screenshots/practice-arena.png)
