@@ -93,3 +93,8 @@ All five core features have been developed and tested locally. Online deployment
 ---
 
 **Developed as a student project to make programming more interactive and accessible.**
+## Screenshots
+
+### CodeBuddy Homepage
+
+![CodeBuddy Homepage](screenshots/codebuddy-homepage.png)
