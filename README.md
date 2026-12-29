@@ -79,6 +79,28 @@ Built using Python, Flask, JavaScript and Google's Gemini API, CodeBuddy provide
 
 8. Open `index.html` using VS Code Live Server.
 
+## Screenshots
+
+### CodeBuddy Homepage
+
+![CodeBuddy Homepage](screenshots/CodeBuddy_homepage.png)
+
+### AI Code Explainer
+
+![Code Explainer](screenshots/code-explainer.png)
+
+### Smart Debugger
+
+![Smart Debugger](screenshots/smart-debugger.png)
+
+### AI Coding Tutor
+
+![AI Coding Tutor](screenshots/coding-tutor.png)
+
+### AI Practice Arena
+
+![Practice Arena](screenshots/practice-arena.png)
+
 ## Project Status
 
 All five core features have been developed and tested locally. Online deployment is planned.
@@ -93,20 +115,3 @@ All five core features have been developed and tested locally. Online deployment
 ---
 
 **Developed as a student project to make programming more interactive and accessible.**
-## Screenshots
-
-### CodeBuddy Homepage
-
-![CodeBuddy Homepage](screenshots/CodeBuddy_homepage.png)
-
-### AI Code Explainer
-![Code Explainer](screenshots/code-explainer.png)
-
-### Smart Debugger
-![Smart Debugger](screenshots/smart-debugger.png)
-
-### AI Coding Tutor
-![AI Coding Tutor](screenshots/coding-tutor.png)
-
-### AI Practice Arena
-![Practice Arena](screenshots/practice-arena.png)
